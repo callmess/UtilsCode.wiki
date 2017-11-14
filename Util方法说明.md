@@ -18,3 +18,19 @@
 * getNumberFromString(String str) 提取字符串中的数字
 * charset2UTF8(String str) 转换UTF-8编码
 * getRandomString(int len) 获取长度len的随机字符
+* contains() 字符A包含字符B?
+* string2FileFromBase64Code() Base64 格式字符串转到文件
+* toJsonStr(Object src) JSon对象 转成JSon字符串
+* json2Collection(String json) JSon字符串转成集合
+
+***
+### [UtilsCode/com/ss/utils/SystemProperties.java](https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/SystemProperties.java) 
+* javaSystemProperties() 在java代码中获取系统的信息  
+
+***
+### [UtilsCode/com/ss/utils/WebSUtil.java] 
+(https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/WebSUtil.java) 
+* getXMLElementMap() 获取xml中元素的Map集合(元素名重复的会被覆盖)
+* execteHttpServer(String soapXml, String url) 调用WebService服务
+* getSoapXML(Map<String, Object> data, String SOAPAction) 获取XML报文
+
