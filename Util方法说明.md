@@ -33,3 +33,18 @@
 * execteHttpServer(String soapXml, String url) 调用WebService服务
 * getSoapXML(Map<String, Object> data, String SOAPAction) 获取XML报文
 
+***
+### [UtilsCode/com/ss/utils/AddSoapHeader.java](https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/AddSoapHeader.java) 
+* 在发送消息前，封装Soap Header 信息
+
+***
+### [UtilsCode/com/ss/utils/HttpFileUtils.java](https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/HttpFileUtils.java) 
+* uploadfile http上传文件
+* postFormData() 模拟FORM表单请求
+* loadResourceByUrl 下载网络资源
+***
+### [UtilsCode/com/ss/utils/JSONUtils.java](https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/JSONUtils.java) 
+
+***
+### [UtilsCode/com/ss/utils/PropertiesUtil.java](https://github.com/callmess/UtilsCode/blob/master/com/ss/utils/PropertiesUtil.java) 
+* getProperty(String key) 读取到配置内容
